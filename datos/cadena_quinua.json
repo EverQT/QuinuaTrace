@@ -14,7 +14,7 @@
     },
     {
       "indice": 1,
-      "marca_tiempo": 1796071416.004384,
+      "marca_tiempo": 1796075330.6997945,
       "datos": {
         "lote": "QUI-001",
         "evento": "cosecha",
@@ -26,12 +26,12 @@
       },
       "hash_previo": "0f80af2417e223b8cd43b78672d0ecc60e0f38528d2c8515bb2f928fd2d97a83",
       "dificultad": 2,
-      "nonce": 122,
-      "hash": "004d4713e047c94310ffb91a31f7f01df202baf22350639b55a7caaf96d1aac0"
+      "nonce": 76,
+      "hash": "00d0c2a395be53bb9439af45ac31d246e74688c7833a399b90fc2b2ea2fe2f0e"
     },
     {
       "indice": 2,
-      "marca_tiempo": 1796071416.0102649,
+      "marca_tiempo": 1796075330.7033417,
       "datos": {
         "lote": "QUI-001",
         "evento": "acopio",
@@ -41,14 +41,14 @@
         "fecha_evento": "2026-11-03",
         "observacion": "Recepción y pesaje; diferencia registrada"
       },
-      "hash_previo": "004d4713e047c94310ffb91a31f7f01df202baf22350639b55a7caaf96d1aac0",
+      "hash_previo": "00d0c2a395be53bb9439af45ac31d246e74688c7833a399b90fc2b2ea2fe2f0e",
       "dificultad": 2,
-      "nonce": 164,
-      "hash": "00724a4e9a3e0a34726beda933f8123af1b75398c407d60e19d7e9ae87359535"
+      "nonce": 29,
+      "hash": "00b6aecf8a2816de371d46c9f9efc9b52eff4608057e204eaaf31d6b65cc6a6c"
     },
     {
       "indice": 3,
-      "marca_tiempo": 1796071416.0155008,
+      "marca_tiempo": 1796075330.7046888,
       "datos": {
         "lote": "QUI-001",
         "evento": "procesamiento",
@@ -58,14 +58,14 @@
         "fecha_evento": "2026-11-05",
         "observacion": "Limpieza y selección del grano"
       },
-      "hash_previo": "00724a4e9a3e0a34726beda933f8123af1b75398c407d60e19d7e9ae87359535",
+      "hash_previo": "00b6aecf8a2816de371d46c9f9efc9b52eff4608057e204eaaf31d6b65cc6a6c",
       "dificultad": 2,
-      "nonce": 125,
-      "hash": "0086c67a41b5d0ab3030e69182be413c1f66fb7f1e47f38055dc446c568932b9"
+      "nonce": 57,
+      "hash": "0047fc2caf7b5010297c29c644527c6fc2ca9bab8796d7c215926e993f5d287f"
     },
     {
       "indice": 4,
-      "marca_tiempo": 1796071416.0188305,
+      "marca_tiempo": 1796075330.7090428,
       "datos": {
         "lote": "QUI-001",
         "evento": "transporte",
@@ -75,14 +75,14 @@
         "fecha_evento": "2026-11-08",
         "observacion": "Salida del lote procesado"
       },
-      "hash_previo": "0086c67a41b5d0ab3030e69182be413c1f66fb7f1e47f38055dc446c568932b9",
+      "hash_previo": "0047fc2caf7b5010297c29c644527c6fc2ca9bab8796d7c215926e993f5d287f",
       "dificultad": 2,
-      "nonce": 138,
-      "hash": "000000a26cef4d3305bc0cfed0d3837fb4c433885756b38981df5ee499188dfd"
+      "nonce": 257,
+      "hash": "00e43c3a42e6cee06ba06c70bcc04b6eb043ecbbcd0e4fad56e2b352294c2d07"
     },
     {
       "indice": 5,
-      "marca_tiempo": 1796071416.02264,
+      "marca_tiempo": 1796075330.721925,
       "datos": {
         "lote": "QUI-001",
         "evento": "recepcion",
@@ -92,14 +92,14 @@
         "fecha_evento": "2026-11-10",
         "observacion": "Recepción final del lote"
       },
-      "hash_previo": "000000a26cef4d3305bc0cfed0d3837fb4c433885756b38981df5ee499188dfd",
+      "hash_previo": "00e43c3a42e6cee06ba06c70bcc04b6eb043ecbbcd0e4fad56e2b352294c2d07",
       "dificultad": 2,
-      "nonce": 185,
-      "hash": "003b3dee2f2f59613e3850d7bdd0b4fc29d9fa79e803d15f4b1e653bbf63cd27"
+      "nonce": 100,
+      "hash": "00b2d4038bc97efd0881fa7a7bec097cdd5af841cc4ae7b5b9dcaf5a060c3bf3"
     },
     {
       "indice": 6,
-      "marca_tiempo": 1796071416.028053,
+      "marca_tiempo": 1796075330.7272494,
       "datos": {
         "lote": "QUI-002",
         "evento": "cosecha",
@@ -109,10 +109,10 @@
         "fecha_evento": "2026-11-02",
         "observacion": "Segundo lote de demostración"
       },
-      "hash_previo": "003b3dee2f2f59613e3850d7bdd0b4fc29d9fa79e803d15f4b1e653bbf63cd27",
+      "hash_previo": "00b2d4038bc97efd0881fa7a7bec097cdd5af841cc4ae7b5b9dcaf5a060c3bf3",
       "dificultad": 2,
-      "nonce": 369,
-      "hash": "008d660ddafe5b288c8bfed9e3a375ddfe26c152db370e53eb3007c31e931b46"
+      "nonce": 8,
+      "hash": "00243cd42df64925c79493389abc978f8f594845bab667694da7a29ef9a82ffc"
     }
   ]
 }
