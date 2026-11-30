@@ -5,10 +5,8 @@
 | Campo | Detalle |
 |--------|---------|
 | **Asignatura** | Blockchain / trazabilidad |
-| **Grupo** | *QUINUA TRACE* |
-| **Integrantes** | *PEÑALOZA LOPEZ ALFIO PABLO
-                     POLO SERRANO MARCO
-                     QUISPE TORREZ * |
+| **Grupo** | QUINUA TRACE |
+| **Integrantes** | PEÑALOZA LOPEZ ALFIO PABLO<br>POLO SERRANO MARCO<br>QUISPE TORREZ |
 | **Repositorio** | https://github.com/EverQT/QuinuaTrace |
 
 ## Descripción
