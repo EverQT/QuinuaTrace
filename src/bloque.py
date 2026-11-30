@@ -15,7 +15,7 @@ class Bloque:
         self.hash = self.calcular_hash()
 
     def contenido(self):
-        """Devuelve los campos que entran en el cálculo del hash."""
+        """Devuelve los campos que participan en el cálculo del hash."""
         return {
             "indice": self.indice,
             "marca_tiempo": self.marca_tiempo,
