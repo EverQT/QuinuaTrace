@@ -3,7 +3,7 @@ from .serializacion import serializar, sha256
 
 
 class Bloque:
-    """Representa un bloque de la cadena con datos de trazabilidad y prueba de trabajo."""
+    """Representa un bloque de la cadena con los datos de trazabilidad y prueba de trabajo."""
 
     def __init__(self, indice, datos, hash_previo, dificultad, marca_tiempo=None):
         self.indice = indice
