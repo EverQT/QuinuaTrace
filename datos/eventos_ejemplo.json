@@ -1,0 +1,56 @@
+[
+  {
+    "lote": "QUI-001",
+    "evento": "cosecha",
+    "lugar": "Salinas de Garci Mendoza, Oruro",
+    "peso_kg": 500,
+    "actor": "COOP-001",
+    "fecha_evento": "2026-11-01",
+    "observacion": "Cosecha inicial del lote"
+  },
+  {
+    "lote": "QUI-001",
+    "evento": "acopio",
+    "lugar": "Centro de acopio comunitario",
+    "peso_kg": 498,
+    "actor": "ACOPIO-001",
+    "fecha_evento": "2026-11-03",
+    "observacion": "Recepción y pesaje; diferencia registrada"
+  },
+  {
+    "lote": "QUI-001",
+    "evento": "procesamiento",
+    "lugar": "Planta de limpieza y selección",
+    "peso_kg": 470,
+    "actor": "ACOPIO-001",
+    "fecha_evento": "2026-11-05",
+    "observacion": "Limpieza y selección del grano"
+  },
+  {
+    "lote": "QUI-001",
+    "evento": "transporte",
+    "lugar": "Ruta hacia centro de distribución",
+    "peso_kg": 470,
+    "actor": "EXPORT-001",
+    "fecha_evento": "2026-11-08",
+    "observacion": "Salida del lote procesado"
+  },
+  {
+    "lote": "QUI-001",
+    "evento": "recepcion",
+    "lugar": "Centro de recepción del comprador",
+    "peso_kg": 470,
+    "actor": "EXPORT-001",
+    "fecha_evento": "2026-11-10",
+    "observacion": "Recepción final del lote"
+  },
+  {
+    "lote": "QUI-002",
+    "evento": "cosecha",
+    "lugar": "Oruro, Bolivia",
+    "peso_kg": 320,
+    "actor": "COOP-001",
+    "fecha_evento": "2026-11-02",
+    "observacion": "Segundo lote de demostración"
+  }
+]
