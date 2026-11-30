@@ -29,7 +29,7 @@ class Bloque:
         return sha256(serializar(self.contenido()))
 
     def minar(self):
-        """Prueba nonces hasta que el hash empiece con la cantidad de ceros de la dificultad."""
+        """Prueba nonces hasta que el hash cumpla la dificultad (ceros iniciales)."""
         objetivo = "0" * self.dificultad
         self.nonce = 0
         self.hash = self.calcular_hash()
